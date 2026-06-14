@@ -1,0 +1,61 @@
+* {
+box-sizing: border-box;
+padding: 0;
+margin: 0;
+}
+
+body {
+height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+#body-lampu {
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+
+background-color: #343434;
+width: 170px;
+height: 290px;
+border-radius: 10px;
+gap: 20px;
+}
+
+.lampu-hijau{
+width: 75px;
+height: 75px;
+border-radius: 50%;
+background: lime;
+opacity: 50%;
+}
+
+.lampu-kuning{
+width: 75px;
+height: 75px;
+border-radius: 50%;
+background: yellow;
+opacity: 50%;
+}
+
+.lampu-merah{
+width: 75px;
+height: 75px;
+border-radius: 50%;
+background: red;
+opacity: 50%;
+}
+
+.lampu-hijau.on{
+opacity: 100%;
+}
+
+.lampu-kuning.on{
+opacity: 100%;
+}
+
+.lampu-merah.on{
+opacity: 100%;
+}
